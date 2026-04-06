@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KM - CNVE | Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-area">
+        <img src="images/logo.km.png" alt="Logo KM - Kalis Magic">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.php">Accueil</a></li>
+            <li><a href="#a-propos">L'Association</a></li>
+            <li><a href="#nos-actions">Nos Actions</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="cta-don"><a href="#soutenir">Faire un Don</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+    <div class="hero-content"> <h1>Kalis Magic CNVE...</h1>
+        <p>Agir ensemble pour...</p>
+        <div class="hero-buttons">
+     <a href="#nos-actions" class="btn-primary">Découvrir</a>
+     <a href="#contact" class="btn-secondary">Rejoindre</a>
+</div>
+    </div>
+</section>
+
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="about-flex">
+                <div class="about-text">
+                    <h2>Qui sommes-nous ?</h2>
+                    <span class="separator"></span>
+                    <p><strong>Kalis Magic</strong> est une association dédiée à l'épanouissement collectif. Notre mission est de <strong>Construire Notre Vivre Ensemble</strong> à travers des projets solidaires, culturels et éducatifs.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/Don a la jeunesse de walèbo.jpg" alt="Notre action de Don">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="equipe" class="team-section">
+    <div class="container">
+        <h2 class="section-title">Le Bureau de l'Association</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="images/presid.png" alt="Président">
+                <h3>N'DA Emmanuel</h3>
+                <p>Président fondateur</p>
+            </div>
+            <div class="team-card">
+                <img src="images/caro.jpg" alt="Secrétaire">
+                <h3>ARINA CAROLINE</h3>
+                <p>Secrétaire Général</p>
+            </div>
+            <div class="team-card">
+                <img src="images/tresorier.jpg" alt="Trésorier">
+                <h3>AMY BAMBA</h3>
+                <p>Trésorier</p>
+            </div>
+            <div class="team-card">
+                <img src="images/vice-presid.png" alt="vice-president">
+                <h3>DAPLE MARIUS</h3>
+                <p>Vice-President</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <section id="nos-actions" class="actions">
+        <div class="container">
+            <h2 class="section-title">Nos Actions & Projets</h2>
+            <div class="action-grid">
+                <article class="action-card">
+                    <img src="images/danse traditionnel Broukro.jpg" alt="Solidarité">
+                    <div class="card-body">
+                        <h3>Solidarité Locale</h3>
+                        <p>Soutien aux familles et partage de ressources.</p>
+                    </div>
+                </article>
+                <article class="action-card">
+                    <img src="images/Demo karaté.jpg" alt="Culture">
+                    <div class="card-body">
+                        <h3>Ateliers Magiques</h3>
+                        <p>Partage culturel et éducatif.</p>
+                    </div>
+                </article>
+                <article class="action-card">
+                    <img src="images/feux d'artifice.jpeg" alt="Impact">
+                    <div class="card-body">
+                        <h3>Impact & Avenir</h3>
+                        <p>Lien durable pour les générations futures.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section class="gallery">
+    <div class="container">
+        <h2 class="section-title">Nos Événements en Images</h2>
+        <div class="gallery-grid">
+            <img src="images/prestation cracheur de feux.jpg" alt="Événement 1">
+            <img src="images/prestation de danse traditionnelle.jpg" alt="Événement 2">
+            <img src="images/prestation schoc.jpg" alt="Événement 3">
+            <img src="images/remise de trophé 3.jpg" alt="Événement 4">
+        </div>
+    </div>
+</section>
+    <section id="soutenir" class="donation-call">
+    <div class="container">
+        <div class="donation-box">
+            <h2>Soutenir KMCNVE</h2>
+            <p>Votre générosité est le moteur de nos actions. Chaque don nous aide à construire notre vivre ensemble à Athis-Mons et ailleurs.</p>
+            <a href="https://www.helloasso.com/associations/construire-notre-vivre-ensemble-athis-mons/formulaires/2" 
+               class="btn-don" 
+               target="_blank">
+               Faire un Don via HelloAsso
+            </a>
+            <p class="small-info">Sécurisé par HelloAsso - Reçu fiscal automatique</p>
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="contact-box">
+            <div class="contact-info">
+                <h2>Contactez-nous</h2>
+                <p>Une question ? Un projet ? L'équipe de <strong>Kalis Magic CNVE</strong> vous répond sous 24h.</p>
+                <div class="info-item">
+                    <span>📍 Athis-Mons, France <br>Yopougon, Côte d'ivoire</span>
+                </div>
+                <div class="info-item">
+                    <span>✉️ kalismagicprod@hotmail.com</span>
+                </div>
+            </div>
+
+            <form action="send-message.php" method="POST" class="contact-form">
+                <div class="input-group">
+                    <input type="text" name="nom" required placeholder=" ">
+                    <label>Votre Nom complet</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" name="mail" required placeholder=" ">
+                    <label>Adresse Email</label>
+                </div>
+                <div class="input-group">
+                    <textarea name="message" rows="5" required placeholder=" "></textarea>
+                    <label>Votre Message</label>
+                </div>
+                <button type="submit" class="btn-submit">
+                    Envoyer le message
+                    <span class="icon">🚀</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column">
+            <h2 class="footer-logo">Kalis Magic <span>CNVE</span></h2>
+            <p>Vivre ensemble à Athis-Mons. Nous œuvrons pour la cohésion sociale et le dynamisme de notre ville.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#bureau">Le Bureau</a></li>
+                <li><a href="#galerie">Événements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Coordonnées</h3>
+            <p>📍 Athis-Mons, 91200</p>
+            <p>✉️ <a href="mailto:kalismagicprod@hotmail.com">kalismagicprod@hotmail.com</a></p>
+            <div class="social-icons">
+                <span class="icon">🇫🇷</span> Association Loi 1901
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Kalis Magic CNVE - Tous droits réservés | Réalisé avec passion</p>
+    </div>
+</footer>
+</body>
+</html>
